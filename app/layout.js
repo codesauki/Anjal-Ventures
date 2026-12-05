@@ -65,10 +65,11 @@ export const metadata = {
     locale: 'en_NG',
     images: [
       {
-        url: '/og-image.png',
+        url: '/og-image-20261205.jpg',
         width: 1200,
         height: 630,
-        alt: 'Anjal Solutions LTD — Enterprise Software & Digital Products',
+        type: 'image/jpeg',
+        alt: 'Anjal Solutions LTD — Enterprise Software & Digital Infrastructure',
       },
     ],
   },
@@ -77,7 +78,7 @@ export const metadata = {
     title: 'Anjal Solutions LTD — Enterprise Software & Digital Products',
     description:
       'Custom software engineering, mobile platforms, restaurant & delivery suites, and cloud systems.',
-    images: ['/og-image.png'],
+    images: ['/og-image-20261205.jpg'],
   },
 }
 
